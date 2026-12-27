@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3d2b6d"/>
+      <stop offset="55%" stop-color="#6b3fa0"/>
+      <stop offset="100%" stop-color="#a44b7d"/>
+    </linearGradient>
+    <linearGradient id="fur" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e6e1f4"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="512" height="512" rx="112" fill="url(#bg)"/>
+
+  <ellipse cx="256" cy="450" rx="150" ry="20" fill="#000" opacity="0.15"/>
+
+  <!-- Хвост: основание выходит из-за правого бедра и плавно завивается -->
+  <path d="M 352 386
+           C 404 380 440 344 438 302
+           C 436 268 406 252 386 266
+           C 370 278 372 300 390 306
+           C 404 311 414 300 410 290"
+        fill="none" stroke="url(#fur)" stroke-width="24" stroke-linecap="round"/>
+
+  <!-- Тело: мягкие плечи, стык с головой без угловатостей -->
+  <path d="M 170 330
+           C 172 300 206 288 256 288
+           C 306 288 340 300 342 330
+           L 342 376
+           C 342 400 304 412 256 412
+           C 208 412 170 400 170 376 Z"
+        fill="url(#fur)"/>
+
+  <!-- Уши: зеркальные -->
+  <path d="M 148 152 L 116 58 L 208 112 Z" fill="url(#fur)"/>
+  <path d="M 364 152 L 396 58 L 304 112 Z" fill="url(#fur)"/>
+  <path d="M 158 143 L 139 96 L 192 122 Z" fill="#e79bb0"/>
+  <path d="M 354 143 L 373 96 L 320 122 Z" fill="#e79bb0"/>
+
+  <!-- Голова -->
+  <path d="M 256 104
+           C 332 104 380 156 380 220
+           C 380 284 328 320 256 320
+           C 184 320 132 284 132 220
+           C 132 156 180 104 256 104 Z"
+        fill="url(#fur)"/>
+
+  <!-- Глаза -->
+  <ellipse cx="202" cy="212" rx="23" ry="26" fill="#241c3a"/>
+  <ellipse cx="310" cy="212" rx="23" ry="26" fill="#241c3a"/>
+  <circle cx="193" cy="202" r="8" fill="#ffffff" opacity="0.92"/>
+  <circle cx="301" cy="202" r="8" fill="#ffffff" opacity="0.92"/>
+  <circle cx="210" cy="224" r="4.5" fill="#ffffff" opacity="0.5"/>
+  <circle cx="318" cy="224" r="4.5" fill="#ffffff" opacity="0.5"/>
+
+  <!-- Нос -->
+  <path d="M 242 252 L 270 252 L 256 268 Z" fill="#e07a92"/>
+
+  <!-- Усы: тёмные, чтобы читались на белой шерсти -->
+  <path d="M 216 254 L 146 246" stroke="#5c5273" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M 216 270 L 148 280" stroke="#5c5273" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M 296 254 L 366 246" stroke="#5c5273" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M 296 270 L 364 280" stroke="#5c5273" stroke-width="7" stroke-linecap="round" fill="none"/>
+
+  <!-- Улыбка -->
+  <path d="M 234 280 Q 256 300 278 280" stroke="#241c3a" stroke-width="8" fill="none" stroke-linecap="round"/>
+
+  <!-- Значок на груди: сплошной силуэт, без «второго лица» -->
+  <g transform="translate(256 350)">
+    <circle r="36" fill="#3b3352"/>
+    <path d="M 0 -24
+             C 12 -24 21 -17 21 -7
+             C 21 4 13 11 4 13
+             L 4 23 L -7 23 L -7 13
+             C -16 11 -21 4 -21 -7
+             C -21 -17 -12 -24 0 -24 Z"
+          fill="#ffffff" opacity="0.95"/>
+    <circle cx="-8" cy="-8" r="5" fill="#3b3352"/>
+    <circle cx="8" cy="-8" r="5" fill="#3b3352"/>
+  </g>
+
+  <!-- Лапы: по три подушечки, зеркально -->
+  <ellipse cx="166" cy="406" rx="44" ry="32" fill="url(#fur)"/>
+  <ellipse cx="346" cy="406" rx="44" ry="32" fill="url(#fur)"/>
+  <circle cx="146" cy="404" r="9" fill="#e79bb0"/>
+  <circle cx="166" cy="412" r="9" fill="#e79bb0"/>
+  <circle cx="186" cy="404" r="9" fill="#e79bb0"/>
+  <circle cx="326" cy="404" r="9" fill="#e79bb0"/>
+  <circle cx="346" cy="412" r="9" fill="#e79bb0"/>
+  <circle cx="366" cy="404" r="9" fill="#e79bb0"/>
+</svg>
